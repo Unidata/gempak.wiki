@@ -52,7 +52,7 @@ The above pqact.conf entry will write images to directories in `$SAT`, which are
 
 ### GOES17 Full Disk*
 
-![](https://www.unidata.ucar.edu/software/gempak/images/GOES17_FullDisk_Channel08_20181227_1929.gif)
+![](https://www.unidata.ucar.edu/software/gempak/images/GOES17_FullDisk_Channel08_20181227_1929.gif?1)
 
 * as seen above there is still a map projection error for GOES17 Full Disk images.
 
