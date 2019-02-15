@@ -7,7 +7,7 @@ For Full Disk and CONUS sectors, GOES16 and GOES17 ABI products are sent across 
 To request these stitched images, add the following request line to your ldmd.conf:
 
     # Unidata ldm-alchemy 
-    REQUEST EXP "GOES" lead.unidata.ucar.edu
+    REQUEST NIMAGE "GOES" lead.unidata.ucar.edu
 
 ## pqact.conf
 
@@ -38,7 +38,7 @@ The above pqact.conf entry will write images to directories in `$SAT`, which are
 
 ![](https://www.unidata.ucar.edu/software/gempak/images/GOES16_CONUS_Channel08_20181227_1942.gif)
 
-### GOES16 PREGI
+### GOES16 PRREGI
 
 ![](https://www.unidata.ucar.edu/software/gempak/images/GOES16_PRREGI_Channel08_20181227_1930.gif)
 
